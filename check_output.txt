@@ -1,0 +1,5 @@
+Bank enumeration vs DP: 108 instances; {'bank': 1518, 'done': 2218, 'slots': 360}
+n=12 k=2 infidelity 14085/32768 0.4298400879
+64 feedback paths, 455 forced leakage trees; 94 cases needing a tail allowance
+80 direct branch tests of measurement drop order and conditional entropy signs
+1024 adaptive paths; reached variance stop 440 ; Gaussian prefactor control 0.3989173

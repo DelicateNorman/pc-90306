@@ -1,0 +1,1 @@
+[PASS] Valid CPTP T_n (n=12, k=2, rate=0.166667, TP err=1.11e-16, eps_n=4.298401e-01 >= floor 2.288818e-04).
